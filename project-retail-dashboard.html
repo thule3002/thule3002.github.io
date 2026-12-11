@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Retail Revenue Dashboard | Vu Anh Thu (Anna) Le</title>
+  <meta name="description" content="Case study: a five-page Power BI revenue dashboard by Vu Anh Thu (Anna) Le, with a star-schema model, 49 DAX measures, and recommendations." />
+  <link rel="canonical" href="https://vuanhthule.com/project-retail-dashboard.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vuanhthule.com/project-retail-dashboard.html" />
+  <meta property="og:title" content="Online Retail Revenue Dashboard | Vu Anh Thu (Anna) Le" />
+  <meta property="og:description" content="Case study: a five-page Power BI revenue dashboard by Vu Anh Thu (Anna) Le, with a star-schema model, 49 DAX measures, and recommendations." />
+  <meta property="og:image" content="https://vuanhthule.com/assets/anna-headshot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=18" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Vu Anh Thu (Anna) Le</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="container">
+        <a class="back-link" href="projects.html"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All projects</a>
+        <div class="cs-hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">Power BI · Business intelligence</p>
+            <h1>Online Retail Revenue Dashboard</h1>
+            <p class="intro">Revenue at a UK online retailer barely grew. I cleaned a million order lines, built a star-schema model with 49 DAX measures, and designed a five-page Power BI dashboard that explains why and where to focus next.</p>
+            <div class="btn-row"><a class="btn btn-rose" href="https://github.com/thule3002/online-retail-revenue-dashboard" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> View on GitHub</a><a class="btn btn-soft" href="https://github.com/thule3002/online-retail-revenue-dashboard/blob/main/powerbi/measures.dax" target="_blank" rel="noopener">See the DAX measures <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+          </div>
+          <aside class="cs-meta reveal"><dl><div><dt>Project</dt><dd>Personal project</dd></div><div><dt>Tools</dt><dd>Power BI, DAX, Python, pandas</dd></div><div><dt>Data</dt><dd>Online Retail II (UCI): about 1M order lines, Dec 2009 – Dec 2011</dd></div></dl></aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="stat-strip reveal"><div><strong>$9.63M</strong><span>FY2011 gross sales (+2.5%)</span></div><div><strong>~1M</strong><span>order lines cleaned</span></div><div><strong>49</strong><span>DAX measures</span></div><div><strong>5</strong><span>dashboard pages</span></div></div>
+        <div class="cs-split">
+          <div class="cs-block reveal">
+            <p class="eyebrow">The business question</p>
+            <h2>Why is revenue flat, and where should we focus?</h2>
+            <p>A UK online gift retailer sells home décor, party supplies and seasonal gifts to customers in about 40 countries, many of them small shops buying wholesale. Revenue barely grew last year. I took the role of the company's business analyst to find out why, and what to do next.</p>
+          </div>
+          <div class="cs-block reveal">
+            <p class="eyebrow">The approach</p>
+            <h2>Five questions, one dashboard</h2>
+            <p>I split the vague question into five measurable ones, and gave each its own dashboard page:</p>
+            <div class="formula">
+              <p><span class="f-tag">Trends</span>How is revenue trending, and how seasonal is it?</p>
+              <p><span class="f-tag">Products</span>Which products drive revenue?</p>
+              <p><span class="f-tag">Customers</span>Who are the best customers, and do they come back?</p>
+              <p><span class="f-tag">Markets</span>Which countries are growing or shrinking?</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">The dashboard</p>
+          <h2>Built in Power BI, KPIs first, then the "why"</h2>
+          <p>Every page has a fiscal-year slicer and a plain-English "What the data says" panel. Screens shown with FY2011 selected.</p>
+        </div>
+        <figure class="cs-figure reveal"><img src="assets/retail-dash-overview.png" alt="Power BI overview page with ten KPI cards, monthly sales versus last year, and sales by region" width="1456" height="819" loading="lazy" /><figcaption>Overview: sales, orders, order value, customers and cancellations, each compared with last year.</figcaption></figure>
+        <div class="dash-grid">
+          <figure class="cs-figure reveal"><img src="assets/retail-dash-trends.png" alt="Trends page with orders versus average order value by month and a weekday by hour sales heatmap" width="1456" height="819" loading="lazy" /><figcaption>Trends: fewer orders but bigger baskets, and a weekday × hour heatmap.</figcaption></figure>
+          <figure class="cs-figure reveal"><img src="assets/retail-dash-products.png" alt="Products page with top 15 products and a Pareto chart" width="1456" height="819" loading="lazy" /><figcaption>Products: 829 of 3,781 products make 80% of sales.</figcaption></figure>
+        </div>
+        <div class="dash-grid">
+          <figure class="cs-figure reveal"><img src="assets/retail-dash-customers.png" alt="Customers page with retention KPIs and RFM segment chart" width="1456" height="819" loading="lazy" /><figcaption>Customers: RFM segments, retention and revenue at risk.</figcaption></figure>
+          <figure class="cs-figure reveal"><img src="assets/retail-dash-markets.png" alt="Markets page with UK versus international growth and a country table" width="1456" height="819" loading="lazy" /><figcaption>Markets: the UK is flat while international sales grow 12%.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">How I built it</p>
+          <h2>From a million raw rows to a five-page report</h2>
+        </div>
+        <ol class="cs-steps"><li class="reveal"><span class="step-n">01</span><h3>Clean</h3><p>In Python (pandas), combined two years of transactions, dropped 34K duplicate rows, removed postage and manual adjustments, and split sales from cancellations.</p></li><li class="reveal"><span class="step-n">02</span><h3>Model</h3><p>Designed a star schema: two fact tables at different grains (invoice and product-month) and four dimensions, including a December–November fiscal calendar.</p></li><li class="reveal"><span class="step-n">03</span><h3>Measure</h3><p>Wrote 49 DAX measures: year-over-year with SAMEPERIODLASTYEAR, retention with INTERSECT and EXCEPT, RANKX ranking, a Pareto running total and top-10% share.</p></li><li class="reveal"><span class="step-n">04</span><h3>Segment</h3><p>Scored every registered customer on recency, frequency and spend (RFM) and grouped them into Champions, Loyal, New, At Risk and Lost.</p></li><li class="reveal"><span class="step-n">05</span><h3>Visualize</h3><p>Built five report pages in Power BI with a custom blush theme, a heatmap with conditional formatting, and a takeaway panel on every page.</p></li><li class="reveal"><span class="step-n">06</span><h3>Check</h3><p>Tested every headline number with DAX queries, and dug into surprises (Ireland, cancellations) before reporting them.</p></li></ol>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">Key findings</p>
+          <h2>Growth came from bigger orders, a few products, and abroad</h2>
+        </div>
+        <div class="result-grid even">
+          <figure class="cs-figure reveal">
+            <img src="assets/retail-pareto.svg" alt="Pareto curve: 829 products, 21.9 percent of the range, bring in 80 percent of net sales" width="900" height="560" />
+            <figcaption>A fifth of the products bring in 80% of net sales.</figcaption>
+          </figure>
+          <div class="result-side reveal">
+            <ul class="insight-list">
+              <li><span aria-hidden="true">🛒</span><div><h3>Bigger baskets, fewer orders</h3><p>Sales rose 2.5% while orders fell 4.0%. The average order grew 6.8% to $508, but each customer ordered less often (4.11 orders, down from 4.29).</p></div></li>
+              <li><span aria-hidden="true">🍂</span><div><h3>A very seasonal business</h3><p>September to November brings in 37% of annual sales, and November alone 15%.</p></div></li>
+              <li><span aria-hidden="true">🧁</span><div><h3>A few products carry it</h3><p>829 of 3,781 products (21.9%) make 80% of sales. The Regency Cakestand leads with $159K.</p></div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="result-grid even flip">
+          <figure class="cs-figure reveal">
+            <img src="assets/retail-segments.svg" alt="Customer segments: Champions are 30 percent of customers but 74 percent of registered-customer sales" width="900" height="560" />
+            <figcaption>Champions: 30% of customers, 74% of sales.</figcaption>
+          </figure>
+          <div class="result-side reveal">
+            <ul class="insight-list">
+              <li><span aria-hidden="true">💗</span><div><h3>Customers are concentrated</h3><p>The top 10% of customers bring in 61% of registered-customer sales. 64% of last year's customers came back.</p></div></li>
+              <li><span aria-hidden="true">⏳</span><div><h3>$1.39M is at risk</h3><p>911 "At Risk" customers used to buy often but have gone quiet.</p></div></li>
+              <li><span aria-hidden="true">🌏</span><div><h3>Growth is abroad</h3><p>The UK is 85% of sales but grew 1%. International sales grew 12%, and Asia-Pacific more than quadrupled ($47K to $194K).</p></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">Recommendations</p>
+          <h2>What I would tell leadership</h2>
+        </div>
+        <ul class="insight-list two">
+          <li><span aria-hidden="true">📩</span><div><h3>Win back "At Risk" customers</h3><p>911 customers worth $1.39M. Recovering a quarter of it (about $350K) would beat all of last year's growth.</p></div></li>
+          <li><span aria-hidden="true">🔁</span><div><h3>Get customers ordering more often</h3><p>Reorder reminders and a loyalty tier. Getting back to 4.29 orders per customer is worth roughly $370K a year.</p></div></li>
+          <li><span aria-hidden="true">📦</span><div><h3>Plan for September to November</h3><p>Stock the top-selling fifth of the range by August and start holiday campaigns early.</p></div></li>
+          <li><span aria-hidden="true">🤝</span><div><h3>Grow and protect key accounts abroad</h3><p>Invest in France, Germany and Australia, and check in with top accounts: Ireland's drop came from just one customer cutting back.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="twocol">
+          <article class="note-card reveal">
+            <p class="eyebrow">Limitations</p>
+            <ul class="findings">
+              <li>15% of sales are guest checkouts with no customer ID, so customer metrics cover registered customers only.</li>
+              <li>The data has revenue but no costs, so this is a revenue analysis, not a profit analysis.</li>
+              <li>Growth rates for small countries look large because they start from a small base.</li>
+            </ul>
+          </article>
+          <article class="note-card reveal">
+            <p class="eyebrow">What I learned</p>
+            <p>The two scariest numbers, Ireland down 25% and cancellations up, each turned out to be a single customer or a single order. Checking the details before reporting changed the story. I also learned to design a dashboard around the questions a manager asks, not around the data.</p>
+            <p class="muted-sm">Data: Online Retail II, UCI Machine Learning Repository (CC BY 4.0).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section next-wrap">
+      <div class="container">
+        <a class="next-project reveal" href="project-finance-health-checker.html">
+          <span class="kicker">Next project · Python · Financial analytics</span>
+          <span class="next-title">Personal Finance Health Checker <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Vu Anh Thu (Anna) Le</p>
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
+        <a href="https://github.com/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> GitHub</a>
+        <a href="mailto:thule300222@gmail.com"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=9"></script>
+</body>
+</html>

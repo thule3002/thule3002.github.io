@@ -654,3 +654,7 @@ html { scroll-padding-top: 100px; }
 @media (max-width: 760px) { .insight-list.two { grid-template-columns: 1fr; } }
 /* six steps: two rows of three instead of five + one */
 @media (min-width: 1001px) { .cs-steps:has(> li:nth-child(6)) { grid-template-columns: repeat(3, 1fr); } }
+
+/* Dashboard screenshot gallery (retail case study) */
+.dash-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; margin-top: 28px; }
+@media (max-width: 860px) { .dash-grid { grid-template-columns: 1fr; } }
