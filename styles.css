@@ -641,3 +641,10 @@ html { scroll-padding-top: 100px; }
   .reg-table.compact th, .reg-table.compact td { padding: 9px 6px; font-size: 0.8rem; }
   .reg-table.compact th { letter-spacing: .04em; }
 }
+
+/* ---- v16: UEH volunteer photos (landscape, staggered) ---- */
+.collage.stagger { grid-template-columns: 1fr; gap: 22px; }
+.collage.stagger .photo { width: 88%; }
+.collage.stagger .photo:last-child { margin-left: auto; }
+.collage.stagger .photo img { height: auto; aspect-ratio: 3 / 2; }
+@media (max-width: 760px) { .collage.stagger .photo { width: 100%; } }
