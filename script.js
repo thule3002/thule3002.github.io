@@ -1,19 +1,16 @@
 // Footer year
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 // Mobile menu
 const toggle = document.querySelector(".nav-toggle");
 const links = document.querySelector(".nav-links");
-toggle.addEventListener("click", () => {
-  const open = links.classList.toggle("open");
-  toggle.setAttribute("aria-expanded", open);
-});
-links.querySelectorAll("a").forEach((a) =>
-  a.addEventListener("click", () => {
-    links.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-  })
-);
+if (toggle && links) {
+  toggle.addEventListener("click", () => {
+    const open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open);
+  });
+}
 
 // Reveal on scroll
 const revealer = new IntersectionObserver(
@@ -25,26 +22,25 @@ const revealer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+  { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
 );
 document.querySelectorAll(".reveal").forEach((el) => revealer.observe(el));
 
-// Highlight the nav link for the section in view
-const navMap = new Map(
-  [...links.querySelectorAll('a[href^="#"]')].map((a) => [a.getAttribute("href").slice(1), a])
-);
-const spy = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        navMap.forEach((a) => a.classList.remove("active"));
-        navMap.get(e.target.id)?.classList.add("active");
-      }
-    });
-  },
-  { rootMargin: "-45% 0px -50% 0px" }
-);
-navMap.forEach((_, id) => {
-  const el = document.getElementById(id);
-  if (el) spy.observe(el);
-});
+// Contact form: open the visitor's email app with a pre-filled draft
+const form = document.getElementById("contact-form");
+if (form) {
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const val = (id) => document.getElementById(id).value.trim();
+    const name = val("cf-name");
+    const email = val("cf-email");
+    const subject = val("cf-subject") || "Role or project inquiry";
+    const message = val("cf-message");
+    const body = `${message}\n\n${name}\n${email}`;
+    window.location.href =
+      "mailto:thule300222@gmail.com?subject=" +
+      encodeURIComponent(subject) +
+      "&body=" +
+      encodeURIComponent(body);
+  });
+}
