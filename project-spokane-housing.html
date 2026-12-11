@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spokane Housing Market Analysis | Vu Anh Thu (Anna) Le</title>
+  <meta name="description" content="Case study: regression analysis by Vu Anh Thu (Anna) Le of what drives home values across Spokane County census tracts." />
+  <link rel="canonical" href="https://vuanhthule.com/project-spokane-housing.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vuanhthule.com/project-spokane-housing.html" />
+  <meta property="og:title" content="Spokane Housing Market Analysis | Vu Anh Thu (Anna) Le" />
+  <meta property="og:description" content="Case study: regression analysis by Vu Anh Thu (Anna) Le of what drives home values across Spokane County census tracts." />
+  <meta property="og:image" content="https://vuanhthule.com/assets/anna-headshot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=13" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Vu Anh Thu (Anna) Le</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="container">
+        <a class="back-link" href="projects.html"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All projects</a>
+        <div class="cs-hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">R · Econometrics</p>
+            <h1>Spokane Housing Market Analysis</h1>
+            <p class="intro">Why do some Spokane neighborhoods have much higher home values than others? I used census data and regression models to find out.</p>
+            <div class="btn-row"><a class="btn btn-rose" href="https://github.com/thule3002/spokane-housing-market-analysis" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> View on GitHub</a><a class="btn btn-soft" href="https://docs.google.com/document/d/1I-hH_N9HxyDB_dLKyzXG8BLry7Kwh47ZyPmXHAI8xFc/edit" target="_blank" rel="noopener">Read the write-up <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+          </div>
+          <aside class="cs-meta reveal"><dl><div><dt>Course</dt><dd>ECON 355 Regression Analysis, Gonzaga University · Fall 2025</dd></div><div><dt>Tools</dt><dd>R, OLS regression, NHGIS census data</dd></div><div><dt>Data</dt><dd>Spokane County census tracts, 2019–2023</dd></div></dl></aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="stat-strip reveal"><div><strong>128</strong><span>census tracts</span></div><div><strong>2</strong><span>OLS models</span></div><div><strong>0.63</strong><span>adjusted R²</span></div><div><strong>0.73</strong><span>income elasticity</span></div></div>
+        <div class="cs-split">
+          <div class="cs-block reveal">
+            <p class="eyebrow">The question</p>
+            <h2>Why are some neighborhoods worth more?</h2>
+            <p>How do income, population, and the share of homes built since 2010 relate to housing values across Spokane County? I explored this with census-tract data from NHGIS, combining economic indicators and housing characteristics.</p>
+          </div>
+          <div class="cs-block reveal">
+            <p class="eyebrow">The models</p>
+            <h2>Two log-linear regressions</h2>
+            <div class="formula">
+              <p><span class="f-tag">Model 1 · all tracts</span>ln(median value) = β₀ + β₁ new-home share + β₂ ln(income) + β₃ population</p>
+              <p><span class="f-tag">Model 2 · tracts with newer homes</span>ln(median value) = α₀ + α₁ ln(income) + α₂ population</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">How I approached it</p>
+          <h2>From raw census data to a clear story</h2>
+        </div>
+        <ol class="steps"><li class="reveal"><span class="step-n">01</span><h3>Collect</h3><p>Pulled NHGIS data for Spokane County census tracts, 2019–2023.</p></li><li class="reveal"><span class="step-n">02</span><h3>Prepare</h3><p>Built housing value, income, population, and new-home share variables.</p></li><li class="reveal"><span class="step-n">03</span><h3>Model</h3><p>Estimated two log-linear OLS models in R.</p></li><li class="reveal"><span class="step-n">04</span><h3>Interpret</h3><p>Compared coefficients and model fit across the two samples.</p></li><li class="reveal"><span class="step-n">05</span><h3>Communicate</h3><p>Presented findings and what they mean for housing affordability.</p></li></ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">Results</p>
+          <h2>What the data shows</h2>
+        </div>
+        <div class="result-grid">
+          <figure class="cs-figure reveal">
+            <img src="assets/housing-scatter.svg" alt="Scatter plot of per capita income against median housing value across Spokane census tracts" width="900" height="560" />
+            <figcaption>Income vs. median housing value for each tract. The line is a simple two-variable trend, not the full model.</figcaption>
+          </figure>
+          <div class="result-side reveal">
+            <ul class="insight-list">
+              <li><span aria-hidden="true">💵</span><div><h3>Income matters most</h3><p>Higher per capita income goes with higher home values in both models, with an income elasticity of about 0.73 to 0.78.</p></div></li>
+              <li><span aria-hidden="true">🏠</span><div><h3>Newer homes add value</h3><p>Tracts with a bigger share of homes built since 2010 tend to have higher values in the full sample.</p></div></li>
+              <li><span aria-hidden="true">👥</span><div><h3>Population is subtle</h3><p>Its effect is small and only statistically significant in the second model.</p></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="result-grid flip">
+          <figure class="cs-figure reveal">
+            <img src="assets/model-results.svg" alt="Comparison of income elasticities and adjusted R-squared across the two models" width="900" height="560" />
+            <figcaption>Income elasticity and model fit, from my original ECON 355 report.</figcaption>
+          </figure>
+          <div class="result-side reveal">
+            <div class="table-wrap">
+              <table class="reg-table">
+                <thead><tr><th>Predictor</th><th>All tracts</th><th>Newer-home tracts</th></tr></thead>
+                <tbody>
+                  <tr><td>New-home share</td><td><strong>0.654***</strong></td><td>—</td></tr>
+                  <tr><td>ln(per capita income)</td><td><strong>0.725***</strong></td><td><strong>0.775***</strong></td></tr>
+                  <tr><td>Population</td><td>0.00001</td><td>0.00003**</td></tr>
+                  <tr class="sum"><td>Adjusted R²</td><td>0.635</td><td>0.578</td></tr>
+                  <tr class="sum"><td>Observations</td><td>128</td><td>119</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="muted-sm">*** p &lt; 0.01, ** p &lt; 0.05. These are relationships in observational data, not proof that one variable causes another.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="twocol">
+          <article class="note-card reveal">
+            <p class="eyebrow">What I learned</p>
+            <p>This project connected econometrics, data analysis, and a real community issue. Beyond running models, I learned how important it is to ask the right question, read coefficients carefully, and turn technical results into a clear story.</p>
+          </article>
+          <article class="note-card reveal">
+            <p class="eyebrow">A note on the materials</p>
+            <p>The original R script was not kept, so the repository shares the recovered dataset, model specifications, and reported results instead. The charts were newly made from the recovered data and are labeled that way.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section next-wrap">
+      <div class="container">
+        <a class="next-project reveal" href="project-finance-health-checker.html">
+          <span class="kicker">Next project · Python · Financial analytics</span>
+          <span class="next-title">Personal Finance Health Checker <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Vu Anh Thu (Anna) Le</p>
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
+        <a href="https://github.com/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> GitHub</a>
+        <a href="mailto:thule300222@gmail.com"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=9"></script>
+</body>
+</html>
