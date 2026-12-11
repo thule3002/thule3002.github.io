@@ -648,3 +648,9 @@ html { scroll-padding-top: 100px; }
 .collage.stagger .photo:last-child { margin-left: auto; }
 .collage.stagger .photo img { height: auto; aspect-ratio: 3 / 2; }
 @media (max-width: 760px) { .collage.stagger .photo { width: 100%; } }
+
+/* ---- v17: two-column insight list (recommendations) ---- */
+.insight-list.two { grid-template-columns: 1fr 1fr; }
+@media (max-width: 760px) { .insight-list.two { grid-template-columns: 1fr; } }
+/* six steps: two rows of three instead of five + one */
+@media (min-width: 1001px) { .cs-steps:has(> li:nth-child(6)) { grid-template-columns: repeat(3, 1fr); } }
