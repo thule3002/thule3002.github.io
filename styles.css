@@ -602,3 +602,42 @@ html { scroll-padding-top: 100px; }
 .photo.stack img.inset { width: 62%; aspect-ratio: 770 / 590; left: -44px; bottom: -44px; }
 .photo.stack figcaption { margin-top: 64px; padding-left: 0; text-align: right; }
 @media (max-width: 760px) { .photo.stack img.inset { width: 64%; left: -8px; bottom: -30px; } .photo.stack figcaption { margin-top: 46px; } }
+
+/* ---- v15: Enigma + Costco case studies ---- */
+.note-card p + p { margin-top: 12px !important; }
+.note-card .findings { margin-top: 4px; }
+.pc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.pc-grid > * { min-width: 0; }
+.pc-card { background: var(--card); border-radius: 28px; padding: 30px 30px 26px; box-shadow: var(--shadow); }
+.pc-card.pick { box-shadow: 0 0 0 2px var(--rose), var(--shadow); }
+.pc-card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; margin: 4px 0 14px; }
+.pc-label { font-size: 0.78rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--rose-deep); margin: 14px 0 6px; }
+.pc-pros, .pc-cons { list-style: none; margin: 0; padding: 0; color: var(--muted); }
+.pc-pros li, .pc-cons li { position: relative; padding-left: 26px; margin-bottom: 8px; line-height: 1.5; }
+.pc-pros li::before { content: "+"; position: absolute; left: 4px; color: var(--rose-deep); font-weight: 700; }
+.pc-cons li::before { content: "–"; position: absolute; left: 5px; color: var(--muted); font-weight: 700; }
+.cs-split.three { grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 80px; }
+.cs-split.three > * { min-width: 0; }
+.cs-h3 { font-family: var(--serif); font-weight: 400; font-size: 1.5rem; margin: 0 0 16px; }
+.cs-split.three .reg-table { font-size: 0.92rem; }
+.mini-bars { display: grid; gap: 14px; margin: 6px 0 16px; }
+.mini-bars div { display: grid; grid-template-columns: 1fr auto; row-gap: 6px; align-items: center; }
+.mini-bars span { font-size: 0.95rem; color: var(--ink); }
+.mini-bars b { font-size: 0.95rem; color: var(--muted); }
+.mini-bars i { grid-column: 1 / -1; grid-row: 2; display: block; height: 12px; border-radius: 99px; background: var(--rose-soft); }
+.mini-bars .on i { background: var(--rose-deep); }
+.mini-bars .on b { color: var(--rose-deep); }
+.big-num { font-family: var(--serif); font-size: 4rem; line-height: 1; color: var(--rose-deep) !important; margin: 4px 0 16px; }
+@media (max-width: 1000px) {
+  .pc-grid, .cs-split.three { grid-template-columns: 1fr; }
+  .cs-split.three { gap: 48px; }
+}
+.result-grid.even { grid-template-columns: 1fr 1.05fr; }
+.reg-table.compact th, .reg-table.compact td { padding: 10px 9px; font-size: 0.9rem; white-space: nowrap; }
+.reg-table.compact td:first-child { white-space: normal; }
+@media (max-width: 1000px) { .result-grid.even { grid-template-columns: 1fr; } }
+.cs-block p.big-num { font-family: var(--serif); font-size: 4rem; line-height: 1; color: var(--rose-deep); margin: 4px 0 16px; }
+@media (max-width: 760px) {
+  .reg-table.compact th, .reg-table.compact td { padding: 9px 6px; font-size: 0.8rem; }
+  .reg-table.compact th { letter-spacing: .04em; }
+}

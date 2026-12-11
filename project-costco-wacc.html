@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Costco Cost of Capital (WACC) | Vu Anh Thu (Anna) Le</title>
+  <meta name="description" content="Case study: Costco's weighted average cost of capital estimated by Vu Anh Thu (Anna) Le and team from bond prices, CAPM, and the 10-K." />
+  <link rel="canonical" href="https://vuanhthule.com/project-costco-wacc.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vuanhthule.com/project-costco-wacc.html" />
+  <meta property="og:title" content="Costco Cost of Capital (WACC) | Vu Anh Thu (Anna) Le" />
+  <meta property="og:description" content="Case study: Costco's weighted average cost of capital estimated by Vu Anh Thu (Anna) Le and team from bond prices, CAPM, and the 10-K." />
+  <meta property="og:image" content="https://vuanhthule.com/assets/anna-headshot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=15" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Vu Anh Thu (Anna) Le</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="container">
+        <a class="back-link" href="projects.html"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All projects</a>
+        <div class="cs-hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">Excel · Corporate finance</p>
+            <h1>Costco Cost of Capital (WACC)</h1>
+            <p class="intro">What return does Costco need to earn to create value? We estimated its weighted average cost of capital from bond prices, market data, and the 10-K.</p>
+            <div class="btn-row"><a class="btn btn-rose" href="https://github.com/thule3002/costco-wacc-analysis" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> View on GitHub</a><a class="btn btn-soft" href="assets/Costco-WACC-Report.pdf" target="_blank" rel="noopener">Read the report (PDF) <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+          </div>
+          <aside class="cs-meta reveal"><dl><div><dt>Project</dt><dd>Gonzaga University team project · Spring 2025</dd></div><div><dt>Tools</dt><dd>Excel, Goal Seek, FactSet, Damodaran sector betas</dd></div><div><dt>Data</dt><dd>Costco 2024 10-K and market data as of April 18, 2025</dd></div></dl></aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="stat-strip reveal"><div><strong>6.65%</strong><span>weighted average cost of capital</span></div><div><strong>98.7%</strong><span>of capital is equity</span></div><div><strong>0.754</strong><span>adjusted beta</span></div><div><strong>$442.4B</strong><span>market value of equity</span></div></div>
+        <div class="cs-split">
+          <div class="cs-block reveal">
+            <p class="eyebrow">The question</p>
+            <h2>What return does Costco need to earn?</h2>
+            <p>WACC is the minimum return a company must earn on new investments to satisfy both its lenders and its shareholders. It is the discount rate behind capital budgeting and valuation. Our team estimated Costco's WACC from its 10-K, bond prices, and market data as of April 18, 2025.</p>
+          </div>
+          <div class="cs-block reveal">
+            <p class="eyebrow">The formulas</p>
+            <h2>Two building blocks</h2>
+            <div class="formula">
+              <p><span class="f-tag">WACC</span>= weight of equity × cost of equity + weight of debt × cost of debt × (1 − tax rate)</p>
+              <p><span class="f-tag">Cost of equity (CAPM)</span>= risk-free rate + beta × market risk premium</p>
+            </div>
+            <p class="muted-sm">Costco has no preferred stock, so that term drops out.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">How we built it</p>
+          <h2>Six inputs, one discount rate</h2>
+        </div>
+        <ol class="cs-steps"><li class="reveal"><span class="step-n">01</span><h3>Value the debt</h3><p>Marked 4 public bonds to market price and added $1,126M of private and Japan notes: $5,638M in total.</p></li><li class="reveal"><span class="step-n">02</span><h3>Value the equity</h3><p>$994.50 share price × 444.89M diluted shares = $442.4B.</p></li><li class="reveal"><span class="step-n">03</span><h3>Weight them</h3><p>Debt is 1.3% of capital and equity is 98.7%.</p></li><li class="reveal"><span class="step-n">04</span><h3>Cost of equity</h3><p>Used the 10-year Treasury (4.33%), a bottom-up beta, and an implied market risk premium.</p></li><li class="reveal"><span class="step-n">05</span><h3>Cost of debt & tax</h3><p>Took yields on Costco's bonds and chose a 26% tax rate.</p></li><li class="reveal"><span class="step-n">06</span><h3>Combine</h3><p>Weighted the two costs to reach a 6.65% WACC.</p></li></ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">Results</p>
+          <h2>Costco's WACC is 6.65%</h2>
+        </div>
+        <div class="result-grid even">
+          <figure class="cs-figure reveal">
+            <img src="assets/costco-wacc.svg" alt="Waterfall chart showing the risk-free rate plus beta times market risk premium making a 6.66 percent cost of equity, which combined with debt gives a 6.65 percent WACC" width="900" height="560" />
+            <figcaption>Because debt is so small, WACC is almost the same as the cost of equity.</figcaption>
+          </figure>
+          <div class="result-side reveal">
+            <div class="table-wrap">
+              <table class="reg-table compact">
+                <thead><tr><th>Public bond</th><th>Coupon</th><th>Price</th><th>Market value</th><th>YTW</th></tr></thead>
+                <tbody>
+                  <tr><td>Due May 2027</td><td>3.000%</td><td>97.76</td><td>$977.6M</td><td>4.11%</td></tr>
+                  <tr><td>Due Jun 2027</td><td>1.375%</td><td>94.23</td><td>$1,177.9M</td><td>4.14%</td></tr>
+                  <tr><td>Due Apr 2030</td><td>1.600%</td><td>87.33</td><td>$1,528.3M</td><td>4.43%</td></tr>
+                  <tr><td>Due Apr 2032</td><td>1.750%</td><td>82.86</td><td>$828.6M</td><td>4.63%</td></tr>
+                  <tr class="sum"><td>Public debt</td><td></td><td></td><td>$4,512.4M</td><td>4.33% avg</td></tr>
+                  <tr class="sum"><td>+ Private notes</td><td></td><td></td><td>$1,126.0M</td><td></td></tr>
+                  <tr class="sum"><td>Total debt</td><td></td><td></td><td><strong>$5,638.4M</strong></td><td></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="muted-sm">Market value = face value × price ÷ 100. Source: FactSet, as of April 2025. Costco has no bonds longer than 20 years, so we used all four public notes.</p>
+          </div>
+        </div>
+
+        <div class="cs-split three">
+          <div class="cs-block reveal">
+            <p class="eyebrow">Bottom-up beta</p>
+            <h3 class="cs-h3">Weighted by what Costco sells</h3>
+            <div class="table-wrap">
+              <table class="reg-table compact">
+                <thead><tr><th>Industry</th><th>Weight</th><th>Beta*</th></tr></thead>
+                <tbody>
+                  <tr><td>Grocery &amp; food retail</td><td>54.4%</td><td>0.42</td></tr>
+                  <tr><td>General retail</td><td>33.7%</td><td>0.99</td></tr>
+                  <tr><td>Oil/gas distribution</td><td>12.0%</td><td>0.54</td></tr>
+                  <tr class="sum"><td>Costco</td><td></td><td>0.626</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="muted-sm">*Unlevered. Relevered to 0.632, then adjusted: 0.632 × ⅔ + 1 × ⅓ = <strong>0.754</strong>. Sector betas from Damodaran (NYU Stern); weights from 2024 net sales.</p>
+          </div>
+          <div class="cs-block reveal">
+            <p class="eyebrow">Market risk premium</p>
+            <h3 class="cs-h3">Implied from S&amp;P 500 forecasts</h3>
+            <div class="mini-bars">
+              <div><span>EPS</span><i style="width:41%"></i><b>1.27%</b></div>
+              <div class="on"><span>Cash flow / share</span><i style="width:100%"></i><b>3.09%</b></div>
+              <div><span>Free cash flow / share</span><i style="width:12%"></i><b>0.38%</b></div>
+            </div>
+            <p class="muted-sm">We used Goal Seek to find the premium that makes forecast S&amp;P 500 cash flows match today's index level, and chose cash flow per share because it is less affected by accounting choices than earnings.</p>
+          </div>
+          <div class="cs-block reveal">
+            <p class="eyebrow">Tax rate</p>
+            <h3 class="cs-h3">Between history and the law</h3>
+            <p class="big-num">26%</p>
+            <p class="muted-sm">Costco's average effective tax rate over the last decade was 27.2%, while the federal rate is 21%. We chose 26% as a steady middle ground for long-term planning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="twocol">
+          <article class="note-card reveal">
+            <p class="eyebrow">What it means</p>
+            <p>Costco funds itself almost entirely with equity, so its WACC is driven by the cost of equity. Any project that earns more than about 6.65% creates value for investors. A low beta (0.754) reflects steady demand for groceries and essentials.</p>
+            <p class="muted-sm">Sensitivity check: because debt is only 1.3% of capital, the cost of debt barely matters. Our model used a 7.42% pre-tax rate; using the bonds' 4.33% average yield instead gives a WACC of 6.62%.</p>
+          </article>
+          <article class="note-card reveal">
+            <p class="eyebrow">What I learned</p>
+            <p>This case showed me how much judgment goes into a "simple" number: which bonds count, which beta to trust, and which premium to use. Documenting each choice made our estimate easy to defend.</p>
+            <p class="muted-sm">Team project with three classmates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section next-wrap">
+      <div class="container">
+        <a class="next-project reveal" href="project-finance-health-checker.html">
+          <span class="kicker">Next project · Python · Financial analytics</span>
+          <span class="next-title">Personal Finance Health Checker <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Vu Anh Thu (Anna) Le</p>
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
+        <a href="https://github.com/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> GitHub</a>
+        <a href="mailto:thule300222@gmail.com"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=9"></script>
+</body>
+</html>

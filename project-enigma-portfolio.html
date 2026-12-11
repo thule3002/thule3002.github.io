@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enigma 2.0: A $100K Retirement Portfolio | Vu Anh Thu (Anna) Le</title>
+  <meta name="description" content="Case study: portfolio optimization by Vu Anh Thu (Anna) Le and team, comparing optimal, minimum variance, and maximum return portfolios in Excel." />
+  <link rel="canonical" href="https://vuanhthule.com/project-enigma-portfolio.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vuanhthule.com/project-enigma-portfolio.html" />
+  <meta property="og:title" content="Enigma 2.0: A $100K Retirement Portfolio | Vu Anh Thu (Anna) Le" />
+  <meta property="og:description" content="Case study: portfolio optimization by Vu Anh Thu (Anna) Le and team, comparing optimal, minimum variance, and maximum return portfolios in Excel." />
+  <meta property="og:image" content="https://vuanhthule.com/assets/anna-headshot.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=15" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Vu Anh Thu (Anna) Le</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero">
+      <div class="container">
+        <a class="back-link" href="projects.html"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All projects</a>
+        <div class="cs-hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">Excel · Portfolio optimization</p>
+            <h1>Enigma 2.0: A $100K Retirement Portfolio</h1>
+            <p class="intro">A client with $100,000 and 10 years needs at least a 10% annual return. We used ten years of monthly data and Excel Solver to find the portfolio with the best risk-adjusted return.</p>
+            <div class="btn-row"><a class="btn btn-rose" href="https://github.com/thule3002/enigma-portfolio-optimization" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> View on GitHub</a><a class="btn btn-soft" href="https://github.com/thule3002/enigma-portfolio-optimization/raw/main/Enigma-Portfolio-Model.xlsx" target="_blank" rel="noopener">Download the Excel model <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+          </div>
+          <aside class="cs-meta reveal"><dl><div><dt>Project</dt><dd>Gonzaga University team project · Spring 2025</dd></div><div><dt>Tools</dt><dd>Excel, Solver, Fama-French data</dd></div><div><dt>Data</dt><dd>10 securities, monthly returns, Feb 2015 to Feb 2025</dd></div></dl></aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="stat-strip reveal"><div><strong>$774K</strong><span>grown from $100K in 10 years</span></div><div><strong>1.19</strong><span>Sharpe ratio (market 0.41)</span></div><div><strong>20.5%</strong><span>expected annual return</span></div><div><strong>10</strong><span>securities, 121 months</span></div></div>
+        <div class="cs-split">
+          <div class="cs-block reveal">
+            <p class="eyebrow">The brief</p>
+            <h2>A retirement portfolio that has to work</h2>
+            <p>Our client had $100,000, a 10-year horizon, and needed at least a 10% expected annual return to reach their retirement goal. As their consulting team, we had to recommend a diversified portfolio of at least 10 securities with the best risk/return trade-off, and explain it in plain language.</p>
+          </div>
+          <div class="cs-block reveal">
+            <p class="eyebrow">The approach</p>
+            <h2>Mean-variance optimization in Excel</h2>
+            <p>We pulled ten years of monthly returns and used Excel Solver to build three portfolios from the same ten securities. Each holding was kept between 3% and 30% so no single stock could take over.</p>
+            <div class="formula">
+              <p><span class="f-tag">Optimal</span>maximize Sharpe = (expected return − risk-free rate) ÷ standard deviation</p>
+              <p><span class="f-tag">Min variance</span>minimize standard deviation</p>
+              <p><span class="f-tag">Max return</span>maximize expected return</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">How we built it</p>
+          <h2>From ten tickers to a recommendation</h2>
+        </div>
+        <ol class="cs-steps"><li class="reveal"><span class="step-n">01</span><h3>Select</h3><p>Chose 10 securities across tech, finance, energy, retail, and gold: AAPL, MSFT, AMZN, TSLA, NFLX, JPM, V, XOM, COST, and GLD.</p></li><li class="reveal"><span class="step-n">02</span><h3>Collect</h3><p>Used monthly returns from Feb 2015 to Feb 2025, plus the Fama-French risk-free rate and market return.</p></li><li class="reveal"><span class="step-n">03</span><h3>Optimize</h3><p>Ran Excel Solver three times: maximize Sharpe, minimize variance, and maximize return.</p></li><li class="reveal"><span class="step-n">04</span><h3>Measure</h3><p>Tracked Sharpe, Sortino, standard deviation, max drawdown, 5% VaR, and growth of $100K.</p></li><li class="reveal"><span class="step-n">05</span><h3>Advise</h3><p>Compared each portfolio with the market and matched it to the client's risk tolerance.</p></li></ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">Results</p>
+          <h2>All three portfolios beat the market's return</h2>
+        </div>
+        <div class="result-grid even">
+          <figure class="cs-figure reveal">
+            <img src="assets/enigma-growth.svg" alt="Line chart of how $100,000 grew in the optimal, minimum variance, and maximum return portfolios compared with the market, 2015 to 2025" width="900" height="560" />
+            <figcaption>Growth of $100,000 in each portfolio, from our Excel model.</figcaption>
+          </figure>
+          <div class="result-side reveal">
+            <div class="table-wrap">
+              <table class="reg-table compact">
+                <thead><tr><th></th><th>Optimal</th><th>Min var.</th><th>Max return</th><th>Market</th></tr></thead>
+                <tbody>
+                  <tr><td>Expected return</td><td><strong>20.5%</strong></td><td>17.7%</td><td>30.5%</td><td>10.9%</td></tr>
+                  <tr><td>Std. deviation</td><td>13.6%</td><td><strong>12.4%</strong></td><td>30.8%</td><td>15.9%</td></tr>
+                  <tr><td>Sharpe ratio</td><td><strong>1.19</strong></td><td>1.08</td><td>0.85</td><td>0.41</td></tr>
+                  <tr><td>Sortino ratio</td><td><strong>1.87</strong></td><td>1.59</td><td>1.52</td><td>0.55</td></tr>
+                  <tr><td>Max drawdown</td><td>−20.3%</td><td><strong>−14.5%</strong></td><td>−45.8%</td><td>−25.5%</td></tr>
+                  <tr class="sum"><td>$100K became</td><td>$774K</td><td>$590K</td><td>$2.08M</td><td>$292K</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="muted-sm">Risk-free rate 4.3%. Market = Fama-French U.S. market return from our workbook (Feb 2015 to Dec 2024), measured with the same formulas.</p>
+          </div>
+        </div>
+
+        <div class="result-grid flip">
+          <figure class="cs-figure reveal">
+            <img src="assets/enigma-weights.svg" alt="Bar charts of how much of each portfolio went into each of the ten securities" width="900" height="520" />
+            <figcaption>Weights chosen by Solver for each portfolio.</figcaption>
+          </figure>
+          <div class="result-side reveal">
+            <ul class="insight-list">
+              <li><span aria-hidden="true">⚖️</span><div><h3>Optimal leans on steady names</h3><p>Gold (26%), Microsoft (25%), Costco (20%), and JPMorgan (11%) carry most of the weight. Gold moves differently from stocks, which lowers risk.</p></div></li>
+              <li><span aria-hidden="true">🛡️</span><div><h3>Min variance adds defense</h3><p>It maxes out gold at 30% and adds Exxon (15%), giving the smallest drawdown of the three.</p></div></li>
+              <li><span aria-hidden="true">🚀</span><div><h3>Max return chases growth</h3><p>Tesla and Netflix hit the 30% cap. Returns are huge, but so are the swings: a 46% drop at its worst.</p></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tint">
+      <div class="container">
+        <div class="head reveal">
+          <p class="eyebrow">Advising the client</p>
+          <h2>Which portfolio fits which investor</h2>
+        </div>
+        <div class="pc-grid">
+          <article class="pc-card pick reveal"><span class="kicker">Our recommendation</span><h3>Optimal</h3><p class="pc-label">Pros</p><ul class="pc-pros"><li>Best Sharpe (1.19) and Sortino (1.87)</li><li>20.5% expected return, double the 10% goal</li><li>Smaller drawdown than the market</li></ul><p class="pc-label">Cons</p><ul class="pc-cons"><li>Still a 20% drop at its worst</li><li>Heavy in a few names: gold, Microsoft, Costco</li></ul></article>
+          <article class="pc-card  reveal"><span class="kicker">For a cautious client</span><h3>Min variance</h3><p class="pc-label">Pros</p><ul class="pc-pros"><li>Lowest volatility (12.4%)</li><li>Smallest drawdown (−14.5%)</li><li>Still clears the 10% goal</li></ul><p class="pc-label">Cons</p><ul class="pc-cons"><li>Lowest growth of the three</li><li>Less upside if markets rally</li></ul></article>
+          <article class="pc-card  reveal"><span class="kicker">For a high risk tolerance</span><h3>Max return</h3><p class="pc-label">Pros</p><ul class="pc-pros"><li>Highest return: $100K to $2.08M</li><li>Still beats the market on Sharpe</li></ul><p class="pc-label">Cons</p><ul class="pc-cons"><li>Twice the market's volatility</li><li>Worst drawdown (−45.8%)</li><li>60% in just two stocks</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="twocol">
+          <article class="note-card reveal">
+            <p class="eyebrow">Concerns for a retirement plan</p>
+            <ul class="findings">
+              <li>Mean-variance theory assumes past returns, volatility, and correlations will repeat. The last decade was unusually strong for big tech.</li>
+              <li>It treats risk as standard deviation and assumes returns are roughly normal, so it can underestimate rare crashes.</li>
+              <li>It ignores taxes, trading costs, inflation, rebalancing, and when the client will need to withdraw money.</li>
+            </ul>
+          </article>
+          <article class="note-card reveal">
+            <p class="eyebrow">What I learned</p>
+            <p>Building the model taught me how Solver constraints shape the answer, and how to read Sharpe, Sortino, drawdown, and VaR together instead of chasing one number. The hardest part was explaining the trade-offs simply enough for a client to choose.</p>
+            <p class="muted-sm">Team project with three classmates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section next-wrap">
+      <div class="container">
+        <a class="next-project reveal" href="project-costco-wacc.html">
+          <span class="kicker">Next project · Excel · Corporate finance</span>
+          <span class="next-title">Costco Cost of Capital (WACC) <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Vu Anh Thu (Anna) Le</p>
+      <div class="footer-social">
+        <a href="https://linkedin.com/in/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
+        <a href="https://github.com/thule3002" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg> GitHub</a>
+        <a href="mailto:thule300222@gmail.com"><svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=9"></script>
+</body>
+</html>
